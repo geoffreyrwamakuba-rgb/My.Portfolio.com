@@ -142,7 +142,7 @@
                     <span class="process-marker"><span class="process-dot"></span></span>
                     <div class="process-text">
                         <p class="process-label">Data</p>
-                        <p class="process-desc">Collect. Validate. Organize.</p>
+                        <p class="process-desc">Collect. Validate. Organise.</p>
                     </div>
                 </div>
                 <div class="process-step is-muted">
@@ -696,7 +696,7 @@
             // Build links HTML - EXACT match to portfolio.html
             const linksHTML = Object.entries(project.links).map(([type, url], i, arr) => {
                 const separator = i < arr.length - 1 ? '<span class="link-separator">|</span>' : '';
-                const label = type.charAt(0).toUpperCase() + type.slice(1);
+                const label = ({ github: 'GitHub' })[type] || type.charAt(0).toUpperCase() + type.slice(1);
                 return `<a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>${separator}`;
             }).join('');
 
