@@ -2,7 +2,7 @@
     {
     "id": 1,
     "title": "Shopify Overview - Protein Works",
-    "description": "In this project I create a dashboard to assess DTC business health.",
+    "description": "In this project I created a dashboard to assess DTC business health.",
     "images": ["assets/images/portfolio/Rev Tableau Image.png","assets/images/portfolio/Ecommerce_Data_Model.svg","assets/images/portfolio/Ecommerce_Data_Flow.svg"],
     "industry": "Ecommerce",
     "category": "visualisation",
@@ -15,7 +15,7 @@
       {
     "id":2,
     "title": "Marketing Overview - Protein Works",
-    "description": "In this project I create a dashboard to assess marketing efficiency.",
+    "description": "In this project I created a dashboard to assess marketing efficiency.",
     "images": ["assets/images/portfolio/Marketing Tableau.png","assets/images/portfolio/Ecommerce_Data_Model.svg","assets/images/portfolio/Ecommerce_Data_Flow.svg"],
     "industry": "Ecommerce",
     "category": "visualisation",
@@ -41,7 +41,7 @@
   {
     "id": 4,
     "title": "FMCG - Post-Acquisition Pipeline",
-    "description": "This project builds an end-to-end data pipeline in Databricks to solve a post-acquisition data integration problem.",
+    "description": "In this project I built an end-to-end data pipeline in Databricks to solve a post-acquisition data integration problem.",
     "images": ["assets/images/portfolio/FMCG_Data_Flow.png","assets/images/portfolio/repo_struc.png"],
     "industry": "FMCG",
     "category": "pipeline",
@@ -67,7 +67,7 @@
   {
     "id": 6,
     "title": "Spark Declarative Pipeline Project",
-    "description": "This project builds an end-to-end data pipeline in Databricks using a declarative approach.",
+    "description": "In this project I built an end-to-end data pipeline in Databricks using a declarative approach.",
     "images": ["assets/images/portfolio/SDP_data_model.png","assets/images/portfolio/Pipeline graph.png","assets/images/portfolio/repo.png"],
     "industry": "saas",
     "category": "pipeline",
@@ -94,7 +94,7 @@
       {
     "id": 8,
     "title": "Exploratory Analysis of Real Estate Data",
-    "description": "In this project I clean, transform and visualise decades of Connecticut real estate data.",
+    "description": "In this project I cleaned, transformed and visualised decades of Connecticut real estate data.",
     "images": ["assets/images/portfolio/scatterplot.png","assets/images/portfolio/filledmap.png",
     "assets/images/portfolio/prop_type.png",
     "assets/images/portfolio/1.1 Connecticut_property_sales_over_time.png" ],
@@ -109,7 +109,7 @@
       {
     "id": 9,
     "title": "Data Warehouse Project",
-    "description": "This project implements a modern data warehouse using the Medallion Architecture and realistic ERP data.",
+    "description": "In this project I implemented a modern data warehouse using the Medallion Architecture and realistic ERP data.",
     "images": ["assets/images/portfolio/data-flow.png"],
     "industry": "finance",
     "category": "visualisation",
@@ -122,7 +122,7 @@
      {
     "id": 10,
     "title": "MRR & Retention Analysis",
-    "description": "Tracking SaaS revenue metrics is key for stakeholders. In this project I use SQL, Python, and Tableau to analyse and visualise MRR & retention.",
+    "description": "Tracking SaaS revenue metrics is key for stakeholders. In this project I used SQL, Python, and Tableau to analyse and visualise MRR & retention.",
     "images": ["assets/images/portfolio/saas-dashboard.png"],
     "industry": "saas",
     "category": "visualisation",
